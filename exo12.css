@@ -1,0 +1,308 @@
+@font-face {
+    font-family: shadow;
+    src: url(/Exercice/Exo\ 012\ Maquette\ Travel\ Book/fonts/ShadowsIntoLight-Regular.ttf);
+}
+
+header {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("/Exercice/Exo\ 012\ Maquette\ Travel\ Book/backpack-mountain.webp") no-repeat center/cover;
+    height: 100vh;
+}
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+
+a {
+    padding: 0px 20px;
+    text-transform: uppercase;
+    color: #fff;
+    text-decoration: none;
+    font-family: sans-serif;
+    margin: 20px 0px 0px 0px;
+}
+
+.section__Titre__H1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    margin: 150px 0px 0px 0px;
+    font-family: "shadow";
+    color: #fff;
+    font-size: 8vh;
+}
+
+h2 {
+    text-align: center;
+    margin: 50px 0px 0px 0px;
+    font-family: "shadow";
+    color: #fff;
+    font-size: 25px;
+}
+
+.div__header__text__icon {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    height: 30vh;
+}
+
+.p__header {
+    text-align: center;
+    color: #fff;
+    font-family: sans-serif;
+    font-size: 30px;
+}
+
+#span__header {
+    color: #fff;
+    font-size: 40px;
+}
+
+.s2 {
+    background-color: #0F4C81;
+    height: 55vh;
+}
+
+h3 {
+    margin: 0px;
+    text-align: center;
+    color: #fff;
+    font-size: 40px;
+    padding: 20px;
+    font-family: "shadow";
+}
+
+.p2 {
+    color: #fff;
+    font-family: sans-serif;
+    margin: 0% 15% 0% 15%;
+    text-align: center;
+}
+
+.div2 {
+    margin: 20px 0px;
+    text-align: center;
+
+}
+
+#sp1 {
+    color: rgba(0, 255, 255, 0.556);
+    font-size: 50px;
+    padding: 0px 30px;
+
+}
+
+#sp2 {
+    color: rgb(209, 158, 28);
+    font-size: 50px;
+    padding: 0px 30px;
+
+}
+
+#sp3 {
+    color: rgb(149, 217, 60);
+    font-size: 50px;
+    padding: 0px 30px;
+
+}
+
+.s3 {
+    background-color: #042746;
+    display: flex;
+    /* justify-content:center; */
+    flex-direction: row;
+    /* flex-wrap: wrap; */
+    padding: 30px;
+
+}
+
+#img2 {
+    max-width: 100%;
+    max-height: 60%;
+    width: 13vh;
+    height: 10vh;
+    flex-grow:1
+    min-width: 4vh;
+    min-height: 6vh;
+    margin: 0px 30px 0px 0px;
+}
+
+
+.div4 {
+    margin: 0 0 0 20px;
+}
+
+.div5 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+
+#sp4 {
+    color: #fff;
+}
+
+h4 {
+    margin: 0px;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    padding: 30px;
+    font-family: "shadow";
+    text-transform: uppercase;
+}
+
+hr {
+    width: 80%;
+    margin-left: 0;
+
+}
+
+.p3 {
+    color: #fff;
+    padding: 0 80px 0 0;
+    font-family: sans-serif;
+}
+
+.s4 {
+    background-color: #042746;
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+
+}
+
+#img5 {
+    max-width: 80%;
+    max-height: 100%;
+    width: 40%;
+    height: 20vh;
+    min-height: 40px;
+    min-width: 40px;
+    margin: 0px 30px 0px 0px;
+}
+
+.div7 {
+    margin: 0 0 0 20px;
+}
+
+.div8 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+
+#sp5 {
+    color: #fff;
+}
+
+.p4 {
+    color: #fff;
+    padding: 0 80px 0 0;
+    font-family: sans-serif;
+}
+
+
+
+
+.s5 {
+    background-color: #042746;
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+
+}
+
+.div10 {
+    margin: 0 0 0 20px;
+}
+
+.div11 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+
+#sp6 {
+    color: #fff;
+}
+
+.p5 {
+    color: #fff;
+    padding: 0 80px 0 0;
+    font-family: sans-serif;
+}
+
+footer {
+    background-color: #0F4C81;
+    height: 30vh;
+
+}
+
+.s6 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+
+h5 {
+    color: #fff;
+    font-size: 20px;
+    font-family: "shadow";
+    text-transform: uppercase;
+}
+
+.p6 {
+    color: #fff;
+    font-family: sans-serif;
+
+}
+
+#hr10 {
+    width: 100%;
+    margin-left: 0;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.p10 {
+    color: #fff;
+    font-family: sans-serif;
+    text-align: center;
+
+}
+
+#scrollUp {
+    position: fixed;
+    bottom: 10px;
+    right: 0px;
+    opacity: 0.5;
+
+}
+
+.footer__back-up-icon {
+    height: 40px;
+    fill: #fff;
+
+}

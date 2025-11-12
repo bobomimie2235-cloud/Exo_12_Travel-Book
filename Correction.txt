@@ -1,0 +1,12 @@
+Correction 1 :
+Bouton scroll : 
+svg + class img dans CSS pour la taille
+
+Ecart à droite :
+Correction : Nav + ajout flex-wrap
+
+Image décalé à droite :
+Marge corrigé
+
+Header : Background trop petit et ne s'adapte pas aux éléments du Header
+Correction :
